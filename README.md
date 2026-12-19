@@ -4,7 +4,7 @@ Addon para World of Warcraft 3.3.5a que lootea automáticamente solo lo que elij
 
 ## Instalación
 
-Copiar la carpeta en `Interface/AddOns/` y reiniciar el juego. La carpeta tiene que llamarse exactamente `SoloLoot` (si se descarga el ZIP de GitHub, quitarle el sufijo `-main`).
+Descargar el ZIP de SoloLoot desde [Releases](https://github.com/Tostti/SoloLoot/releases/latest), extraerlo en `Interface/AddOns/` y reiniciar el juego. La carpeta tiene que llamarse exactamente `SoloLoot`.
 
 ## Uso
 
