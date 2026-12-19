@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: SoloLoot
+## Author: Tostti
+## Version: 1.0.0
+## Notes: Lootea solo los items de la lista. Configuración: /sololoot
+## SavedVariables: SoloLootDB
+SoloLoot.lua
