@@ -1,6 +1,6 @@
 # SoloLoot
 
-Addon para World of Warcraft 3.3.5a que lootea automáticamente solo lo que elijas. By Tostti.
+Addon para World of Warcraft 3.3.5a que lootea automáticamente solo lo que elijas. Útil para farmear cosas específicas rápidamente sin llenar las bolsas. 
 
 ## Instalación
 
@@ -18,3 +18,11 @@ Abrir la configuración con `/sololoot`. Se puede:
 Hasta agregar items o elegir una calidad mínima, solo lootea el dinero: el resto queda en el cadáver. Mantener Shift al lootear abre la ventana normal.
 
 La ventana está en español, pero el addon funciona en cualquier idioma: los nombres se agregan como aparecen en el cliente.
+
+> [!WARNING]  
+> El addon funciona comparando texto. Si bien no distingue entre mayúsculas y minúsculas, si necesita tener correctamente los acentos (Por ejemplo "Paño rúnico").
+
+# Screenshots
+
+<img width="431" height="605" alt="image" src="https://github.com/user-attachments/assets/8feba1d4-37a0-4387-994e-8f1b5bea4649" />
+<img width="431" height="605" alt="image" src="https://github.com/user-attachments/assets/03c879a5-df09-4710-b564-6c87d32ff05c" />
