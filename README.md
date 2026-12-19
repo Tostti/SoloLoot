@@ -15,7 +15,16 @@ Abrir la configuración con `/sololoot`. Se puede:
 - Lootear todo a partir de una calidad mínima.
 - Elegir si se lootea el dinero y si la ventana de botín se cierra al terminar.
 
-Hasta agregar items o elegir una calidad mínima, solo lootea el dinero: el resto queda en el cadáver. Mantener Shift al lootear abre la ventana normal.
+Hasta agregar items o elegir una calidad mínima, solo lootea el dinero: el resto queda en el cadáver.
+
+### Omitir el addon con Shift
+
+Para lootear un cadáver sin el filtro, mantener **Shift** mientras se hace clic derecho sobre él, hasta que se abra el botín. El addon no interviene y el juego actúa como siempre:
+
+- Con la configuración por defecto del juego, Shift es la tecla de despojo automático, así que se lootea **todo**.
+- Si en las opciones de interfaz se asigna otra tecla al despojo automático (o ninguna), Shift abre la ventana normal para elegir a mano.
+
+El despojo automático del juego tiene que estar desactivado (viene así por defecto). Si está activado, el juego lootea todo por su cuenta, sin pasar por el filtro.
 
 La ventana está en español, pero el addon funciona en cualquier idioma: los nombres se agregan como aparecen en el cliente.
 
@@ -26,3 +35,7 @@ La ventana está en español, pero el addon funciona en cualquier idioma: los no
 
 <img width="431" height="605" alt="image" src="https://github.com/user-attachments/assets/8feba1d4-37a0-4387-994e-8f1b5bea4649" />
 <img width="431" height="605" alt="image" src="https://github.com/user-attachments/assets/03c879a5-df09-4710-b564-6c87d32ff05c" />
+
+# Licencia
+
+[MIT](LICENSE)
